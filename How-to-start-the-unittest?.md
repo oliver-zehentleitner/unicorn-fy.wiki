@@ -1,3 +1,3 @@
-Start the unittest with `./unittest_binance_manager`.
+Start the unittest with `pytest`.
 
 (depends on pytest - `pip install -U pytest`)
