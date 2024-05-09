@@ -1,14 +1,7 @@
-## URLs
-Conda-Forge feedstock: https://github.com/conda-forge/unicorn-fy-feedstock
+### Packaging
+1. Update Version with `python3 dev/set_version.py X.X.X`
+2. [Create docs](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/How-to-create-docs%3F) with `dev/sphinx/create_docs.sh`
+3. Push to GitHub!
+4. Start Workflow for GitHub and PyPi: https://github.com/LUCIT-Systems-and-Development/unicorn-fy/actions/workflows/build_wheels.yml
+5. Start Workflow for Anaconda: https://github.com/LUCIT-Systems-and-Development/unicorn-binance-fy/actions/workflows/build_conda.yml
 
-## Create and distribute releases
-### Prerequisite
-- Linux with Python > 3.7
-
-### Packageing
-1. Update Version in Changelog, Sphinx `config.py` and Manager
-2. [Create docs](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite/wiki/How-to-create-docs%3F)
-3. ./pypi/create_wheel.sh
-4. ./pypi/upload_wheel.sh
-5. Create Github Release and upload files 
-6. Edit discussion title (add version)
