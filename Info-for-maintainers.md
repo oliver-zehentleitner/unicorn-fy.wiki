@@ -4,4 +4,4 @@
 3. Push to GitHub!
 4. Start Workflow for GitHub and PyPi: https://github.com/LUCIT-Systems-and-Development/unicorn-fy/actions/workflows/build_wheels.yml
 5. Start Workflow for Anaconda: https://github.com/LUCIT-Systems-and-Development/unicorn-fy/actions/workflows/build_conda.yml
-
+6. https://github.com/conda-forge/unicorn-fy-feedstock
