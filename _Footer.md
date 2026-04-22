@@ -1,2 +1,2 @@
-[UnicornFy](https://github.com/LUCIT-Systems-and-Development/unicorn-fy) and all other tools of the [UNICORN Binance Suite](https://github.com/LUCIT-Systems-and-Development/unicorn-binance-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
-[this guide](https://github.com/LUCIT-Systems-and-Development/unicorn-fy/blob/master/CONTRIBUTING.md).
+[UnicornFy](https://github.com/oliver-zehentleitner/unicorn-fy) and all other tools of the [UNICORN Binance Suite](https://github.com/oliver-zehentleitner/unicorn-binance-suite) are open source projects which welcomes contributions which can be anything from simple documentation fixes and reporting dead links to new features. To contribute follow 
+[this guide](https://github.com/oliver-zehentleitner/unicorn-fy/blob/master/CONTRIBUTING.md).
